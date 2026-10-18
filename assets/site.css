@@ -30,7 +30,7 @@ img { display: block; height: auto; }
 .header-inner { display: flex; align-items: center; justify-content: space-between; min-height: 98px; gap: 32px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; text-decoration: none; font-size: 27px; font-weight: 700; letter-spacing: -1.1px; line-height: 1; }
 .brand:hover { color: var(--ink); }
-.brand-mark { display: grid; place-items: center; background: var(--accent); color: white; width: 38px; height: 44px; font: 32px Georgia, serif; clip-path: polygon(0 0,100% 0,100% 75%,50% 100%,0 75%); padding-bottom: 5px; }
+.brand-mark { width: 48px; height: 48px; }
 .brand small { display: block; margin-top: 6px; font-size: 9px; font-weight: 500; letter-spacing: 3px; text-transform: uppercase; }
 .nav { display: flex; align-items: center; flex-wrap: wrap; gap: 25px; }
 .nav a { font-size: 14px; font-weight: 600; text-decoration: none; padding: 8px 0; border-bottom: 2px solid transparent; }
@@ -171,6 +171,7 @@ code { font-size: .9em; overflow-wrap: anywhere; }
   .notice .notice-detail { display: none; }
   .header-inner { align-items: start; flex-direction: column; padding-block: 22px 16px; gap: 20px; }
   .brand { font-size: 25px; }
+  .brand-mark { width: 44px; height: 44px; }
   .nav { gap: 8px 19px; width: 100%; }
   .nav a { font-size: 13px; }
   .nav .nav-labs { padding: 6px 11px; }

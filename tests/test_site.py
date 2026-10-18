@@ -14,6 +14,15 @@ class SiteTests(unittest.TestCase):
     def test_source_is_valid(self):
         self.assertEqual(site.validate(ROOT)[0], 7)
 
+    def test_every_page_uses_the_current_brand_mark(self):
+        templates = [ROOT / name for name in site.PAGES] + [ROOT / "scripts" / "document.html"]
+        for path in templates:
+            text = path.read_text(encoding="utf-8")
+            with self.subTest(page=path.name):
+                self.assertNotIn(">v</span>", text)
+                self.assertEqual(text.count('class="brand-mark"'), text.count('class="brand"'))
+                self.assertIn("assets/vareleira-simbolo.svg", text)
+
     def test_duplicate_id_is_reported(self):
         page = site.Page('<main id="x"><p id="x">Text</p></main>')
         self.assertIn("Duplicate id: x", page.errors)

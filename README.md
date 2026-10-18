@@ -51,7 +51,8 @@ no comando e no endereço. Ao terminar, encerre o servidor com `Ctrl+C`.
 | `dados\contexto-v0.1.0.json` | Contexto estruturado em JSON (JavaScript Object Notation) |
 | `assets\site.css` | Estilo compartilhado e responsividade |
 | `assets\brasilia.svg` | Ilustração vetorial original, sem dependências externas |
-| `assets\favicon.svg` | Marca gráfica inicial |
+| `assets\vareleira-simbolo.svg` | Símbolo da marca: quatro camadas formam um "V"; vetorial original, sem dependências externas |
+| `assets\favicon.svg` | Ícone do site: o símbolo com faixas mais espessas para tamanhos pequenos |
 | `artigos\coe-ia-playbook.html` | Cópia atribuída do artigo para preservar sua URL pública |
 
 ## Contribuição, suporte e citação
