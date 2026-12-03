@@ -26,7 +26,7 @@ PAGES = (
 PUBLIC_FILES = PAGES + (
     ".nojekyll", "LICENSE", "NOTICE.md", "DISCLAIMER.md", "SUPPORT.md",
     "SECURITY.md", "CONTRIBUTING.md", "CONTRIBUTORS.md", "CODE_OF_CONDUCT.md",
-    "README.md", "CITATION.cff",
+    "CHANGELOG.md", "README.md", "CITATION.cff",
 )
 PUBLIC_DIRS = ("assets", "dados", "LICENSES", "docs", "artigos")
 ARTICLE = "artigos/coe-ia-playbook.html"

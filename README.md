@@ -1,6 +1,7 @@
 # Vareleira
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0006--0765--4201-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0006-0765-4201)
+[![Release](https://img.shields.io/github/v/release/EdneiMonteiro/vareleira)](https://github.com/EdneiMonteiro/vareleira/releases)
 [![Código: MIT](https://img.shields.io/badge/C%C3%B3digo-MIT-yellow.svg)](LICENSES/MIT.txt)
 [![Conteúdo: CC BY 4.0](https://img.shields.io/badge/Conte%C3%BAdo-CC%20BY%204.0-lightgrey.svg)](LICENSES/CC-BY-4.0.txt)
 [![Validação e Pages](https://github.com/EdneiMonteiro/vareleira/actions/workflows/pages.yml/badge.svg)](https://github.com/EdneiMonteiro/vareleira/actions/workflows/pages.yml)
@@ -48,17 +49,18 @@ no comando e no endereço. Ao terminar, encerre o servidor com `Ctrl+C`.
 | `rag.html` | Introdução ao futuro piloto interno do Assistente de Apólices |
 | `coe.html` | Criação do Centro de Excelência em IA e avaliação de maturidade |
 | `acervo.html` | Materiais disponíveis, planejados, fontes e condições de uso |
-| `dados\contexto-v0.1.0.json` | Contexto estruturado em JSON (JavaScript Object Notation) |
-| `assets\site.css` | Estilo compartilhado e responsividade |
-| `assets\brasilia.svg` | Ilustração vetorial original, sem dependências externas |
-| `assets\vareleira-simbolo.svg` | Símbolo da marca: quatro camadas formam um "V"; vetorial original, sem dependências externas |
-| `assets\favicon.svg` | Ícone do site: o símbolo com faixas mais espessas para tamanhos pequenos |
-| `artigos\coe-ia-playbook.html` | Cópia atribuída do artigo para preservar sua URL pública |
+| `dados/contexto-v0.1.0.json` | Contexto estruturado em JSON (JavaScript Object Notation) |
+| `assets/site.css` | Estilo compartilhado e responsividade |
+| `assets/brasilia.svg` | Ilustração vetorial original, sem dependências externas |
+| `assets/vareleira-simbolo.svg` | Símbolo da marca: quatro camadas formam um "V"; vetorial original, sem dependências externas |
+| `assets/favicon.svg` | Ícone do site: o símbolo com faixas mais espessas para tamanhos pequenos |
+| `artigos/coe-ia-playbook.html` | Cópia atribuída do artigo para preservar sua URL pública |
 
 ## Contribuição, suporte e citação
 
 | Necessidade | Referência |
 | --- | --- |
+| Acompanhar o histórico de versões | [CHANGELOG.md](CHANGELOG.md) |
 | Propor uma mudança ou enviar código | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Consultar regras de convivência e moderação | [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) |
 | Relatar um problema de conteúdo ou apresentação | [SUPPORT.md](SUPPORT.md) |
